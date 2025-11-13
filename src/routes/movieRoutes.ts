@@ -1,6 +1,6 @@
-// import express from "express";
-// import { getAllMovies } from "../controller/movieController";
+import express from "express";
+import { MovieController } from "../controller/movieController";
 
-// const router = express.Router();
+export const movieRouter = express.Router();
 
-// router.get("/movies", getAllMovies);
+movieRouter.get("/", MovieController.getAll).post("/", MovieController.create);
